@@ -10,7 +10,7 @@
 <a href="https://github.com/google/garf/pull/447"><img src="https://img.shields.io/badge/google%2Fgarf-PR%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Merged google/garf PR"/></a>
 </p>
 
-Software student at Addis Ababa Science and Technology University.<br/>
+Geology student at Addis Ababa Science and Technology University.<br/>
 I build agents with tools, memory, approvals and verification, and the apps around them.
 
 </div>
