@@ -2,7 +2,7 @@
 
 **AI Product Engineer | Agent Systems** · Addis Ababa, Ethiopia
 
-I build agents with tools, memory, approvals and verification, and the desktop, web and mobile apps around them. Geology student at Addis Ababa Science and Technology University.
+I build agents with tools, memory, approvals and verification, and the desktop, web and mobile apps around them. Software student at Addis Ababa Science and Technology University.
 
 ## Featured work
 
